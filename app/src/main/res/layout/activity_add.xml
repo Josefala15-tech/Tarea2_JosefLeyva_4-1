@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- EditText para nueva categoría -->
+        <EditText
+            android:id="@+id/edtNewCategory"
+            android:hint="Crear nueva categoría"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Botón para guardar categoría -->
+        <Button
+            android:id="@+id/btnSaveCategory"
+            android:text="Guardar categoría"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- EditText Título de la nota -->
+        <EditText
+            android:id="@+id/edtNoteTitle"
+            android:hint="Título de la nota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- EditText Contenido de la nota -->
+        <EditText
+            android:id="@+id/edtNoteContent"
+            android:hint="Contenido de la nota"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Spinner para seleccionar categoría -->
+        <Spinner
+            android:id="@+id/spinnerCategory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Botón para guardar nota -->
+        <Button
+            android:id="@+id/btnSaveNote"
+            android:text="Guardar nota"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+</ScrollView>
+
